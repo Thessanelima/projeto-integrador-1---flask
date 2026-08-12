@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu do site</title>
+ <style>
+     * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    nav {
+        background-color: #23d6a9de;
+    }
+    nav ul {
+        list-style: none;
+        display: flex;
+    }
+    nav ul li {
+        position: relative;
+    }
+    nav ul li a {
+        display: block;
+        padding: 15px 20px;
+        color: white;
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+    }
+    nav ul li a:hover {
+        background-color: #34495e;
+    }
+ /* Submenu */
+    nav ul li ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: #2c3e50;
+        min-width: 180px;
+    }
+    nav ul li:hover ul {
+        display: block;
+    }
+ 
+    nav ul li ul li {
+        width: 100%;
+    }
+ </style>
+</head>
+<body>
+    <nav>
+ <ul>
+    <li><a href="/tela_principal">Início</a></li>
+       <li>
+            <a href="#">Serviços</a>
+         <ul>
+             <li><a href="/cadastro">Cadastro</a></li>
+             <li><a href="/equipamentos">Equipamentos</a></li>
+             <li><a href="/suporte">Suporte de manutenção </a></li>
+         </ul>
+       </li>
+ <li><a href="/contato">Contato</a></li>
+ </ul>
+    </nav>
+</body>
+</html>
