@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 # Definição de uma rota
 @app.route('/')
-def ola_mundo():
+def login():
   return render_template('login.html')
 
 @app.route('/tela_principal')
