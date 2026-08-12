@@ -10,17 +10,18 @@ def login():
 
 @app.route('/tela_principal')
 def tela_principal():
- return render_template('tela_principal.html')
+ nome_do_servidor = "Thessane"
+ return render_template('tela_principal.html', nome=nome_do_servidor)
 
-@app.route('/cadastro.html')
+@app.route('/cadastro')
 def cadastro_cliente():
   return render_template('cadastro.html')
 
-@app.route('/equipamentos.html')
+@app.route('/equipamentos')
 def equip_ti():
   return render_template('equipamentos.html')
 
-@app.route('/suporte.html')
+@app.route('/suporte')
 def suporte_ti():
   return render_template('suporte.html')
 
